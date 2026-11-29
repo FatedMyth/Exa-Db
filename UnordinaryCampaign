@@ -57,6 +57,7 @@ local Toggle = MainTab:CreateToggle({
             while isRunning do
                 local Event = game:GetService("ReplicatedStorage").Remotes.CampfireAction
                 Event:FireServer("InvestPoint","STR",nil)
+				wait (0.5)
             end
         end
     end,
@@ -70,16 +71,11 @@ local Toggle = MainTab:CreateToggle({
 
         if isRunning then
             while isRunning do
-                if game:GetService("ReplicatedStorage").Remotes.CampfireReady(false) then
 
                 local Event = game:GetService("ReplicatedStorage").Remotes.CampfireReady
 				Event:FireServer(true)
 
-                else
-
-				wait ()
-
-                end
+				wait (0.5)
             end
         end
     end,
@@ -95,12 +91,30 @@ local Toggle = MainTab:CreateToggle({
             while isRunning do
                 local Event = game:GetService("ReplicatedStorage").Remotes.Action
                 Event:FireServer({Ability = "Dragon Breath"}) 
-                wait ()
+                wait (0.5)
             end
         end
     end,
 })
+local Toggle = MainTab:CreateToggle({
+    Name = "Auto vote",
+    CurrentValue = false,
+    Flag = "Toggle2",
+    Callback = function(Value)
+        isRunning = Value -- Update the loop state based on the toggle value
 
+        if isRunning then
+            while isRunning do
+                local Event = game:GetService("ReplicatedStorage").Remotes.EventVote
+                Event:FireServer("2") 
+                wait (0.5)
+				local Event = game:GetService("ReplicatedStorage").Remotes.EventVote
+                Event:FireServer("1") 
+                wait (0.5)
+            end
+        end
+    end,
+})
 
 
 
