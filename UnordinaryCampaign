@@ -112,7 +112,7 @@ end
                 
 				local Event = game:GetService("ReplicatedStorage").Remotes.EventVote
                 Event:FireServer("2") 
-                wait (1)
+                wait (0.5)
             end
         end
     end,
