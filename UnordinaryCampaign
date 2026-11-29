@@ -105,12 +105,14 @@ local Toggle = MainTab:CreateToggle({
 
         if isRunning then
             while isRunning do
+                for i = 1, 10 do
                 local Event = game:GetService("ReplicatedStorage").Remotes.EventVote
                 Event:FireServer("2") 
-                wait (0.5)
+end
+                
 				local Event = game:GetService("ReplicatedStorage").Remotes.EventVote
                 Event:FireServer("1") 
-                wait (0.5)
+                wait (1)
             end
         end
     end,
