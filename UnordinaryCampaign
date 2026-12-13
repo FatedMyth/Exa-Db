@@ -90,7 +90,7 @@ local Toggle = MainTab:CreateToggle({
         if isRunning then
             while isRunning do
                 local Event = game:GetService("ReplicatedStorage").Remotes.Action
-                Event:FireServer({Ability = "Dragon Breath"}) 
+                Event:FireServer({Ability = "Thunder Palm"}) 
                 wait (0.5)
             end
         end
