@@ -73,7 +73,7 @@ Event:FireServer(
 local Event = game:GetService("ReplicatedStorage").Net.Skill
 Event:FireServer(
     3,
-    Vector3.new(14000, 3.3, -4011),
+    Vector3.new(1, 1, 1),
     nil
 ) 
                 wait (0.5)
