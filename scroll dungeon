@@ -59,21 +59,21 @@ local Toggle = MainTab:CreateToggle({
 local Event = game:GetService("ReplicatedStorage").Net.Skill
 Event:FireServer(
     1,
-    Vector3.new(14000, 3.3207049369812012, -4011.708984375),
+    Vector3.new(14000, 3.3, -4011),
     nil
 ) 
                 wait (0.5)
 local Event = game:GetService("ReplicatedStorage").Net.Skill
 Event:FireServer(
     2,
-    Vector3.new(14000, 3.3207039833068848, -4011.708984375),
+    Vector3.new(14000, 3.3, -4011),
     nil
 ) 
                 wait (0.5)
 local Event = game:GetService("ReplicatedStorage").Net.Skill
 Event:FireServer(
     3,
-    Vector3.new(14000, 3.3207039833068848, -4011.708984375),
+    Vector3.new(14000, 3.3, -4011),
     nil
 ) 
                 wait (0.5)
