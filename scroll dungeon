@@ -48,7 +48,7 @@ local Window = Rayfield:CreateWindow({
 
 
 local Toggle = MainTab:CreateToggle({
-    Name = "Auto attack",
+    Name = "Auto Attack",
     CurrentValue = false,
     Flag = "Toggle2",
     Callback = function(Value)
@@ -77,11 +77,17 @@ Event:FireServer(
     nil
 ) 
                 wait (0.5)
+local Event = game:GetService("ReplicatedStorage").Net.Skill
+Event:FireServer(
+    4,
+    Vector3.new(14000, 3.3, -4011),
+    nil
+) 
+                wait (0.5)
             end
         end
     end,
 })
-
 
 
 
