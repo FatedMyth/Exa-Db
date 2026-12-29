@@ -48,7 +48,7 @@ local Window = Rayfield:CreateWindow({
 
 
 local Toggle = MainTab:CreateToggle({
-    Name = "Auto Attack",
+    Name = "Auto attack",
     CurrentValue = false,
     Flag = "Toggle2",
     Callback = function(Value)
@@ -81,6 +81,7 @@ Event:FireServer(
         end
     end,
 })
+
 
 
 
